@@ -1,6 +1,6 @@
 # Publications
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1299--724X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1299-724X)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhay%20Varun%20S-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhay-varun-s-05a06438)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhay%20Varun%20S-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhayvaruns/)
 ![Papers](https://img.shields.io/badge/Papers-3-blue)
 ![Year](https://img.shields.io/badge/Year-2026-informational)
 A curated index of my academic publications, conference papers, and research outputs in Artificial Intelligence and Machine Learning.
@@ -76,7 +76,7 @@ Welcome to my academic publications repository. This repository provides a centr
 
 - **GitHub:** https://github.com/abhay-error
 - **ORCID:** https://orcid.org/0009-0003-1299-724X
-- **LinkedIn:** https://www.linkedin.com/in/abhay-varun-s-05a06438
+- **LinkedIn:** https://www.linkedin.com/in/abhayvaruns/
 
 ## Citation and Reuse
 
